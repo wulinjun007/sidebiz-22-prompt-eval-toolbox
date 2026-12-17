@@ -1,0 +1,444 @@
+{
+ "queriedFrom": "2026-12-17T02:14:31.272Z",
+ "queriedTo": "2026-12-17T02:15:02.084Z",
+ "via": "cursor-github connector getRepository + listCommits(per_page=1)",
+ "repos": [
+  {
+   "name": "promptfoo/promptfoo",
+   "info": {
+    "full": "promptfoo/promptfoo",
+    "stars": 28522,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T23:47:30Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "deffccab8636e1ae0918c2f7391ea86b089b8bd4",
+    "date": "2026-12-16T18:31:06Z",
+    "msg": "test(ci): retain legacy backfill diagnostics (#13334)"
+   }
+  },
+  {
+   "name": "danielmiessler/Fabric",
+   "info": {
+    "full": "danielmiessler/Fabric",
+    "stars": 44952,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T08:38:43Z",
+    "lang": "Go"
+   },
+   "commit": {
+    "sha": "18865a00049b641bf13d9f40152fb84cc83524ef",
+    "date": "2026-12-16T08:38:40Z",
+    "msg": "chore(release): Update version to v1.4.610"
+   }
+  },
+  {
+   "name": "janl/mustache.js",
+   "info": {
+    "full": "janl/mustache.js",
+    "stars": 16721,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Minimal templating with {{mustaches}} in JavaScript",
+    "default_branch": "master",
+    "pushed_at": "2024-06-14T19:54:48Z",
+    "lang": "JavaScript"
+   },
+   "commit": {
+    "sha": "972fd2b27a036888acfcb60d6119317744fac7ee",
+    "date": "2023-01-21T17:51:41Z",
+    "msg": "Makes README.md examples more convenient (#812)"
+   }
+  },
+  {
+   "name": "ajv-validator/ajv",
+   "info": {
+    "full": "ajv-validator/ajv",
+    "stars": 14902,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)",
+    "default_branch": "master",
+    "pushed_at": "2026-09-06T19:59:32Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+    "date": "2026-04-24T13:46:21Z",
+    "msg": "ci: use separate token to push to ajv-dist (#2608)"
+   }
+  },
+  {
+   "name": "simonw/llm",
+   "info": {
+    "full": "simonw/llm",
+    "stars": 12958,
+    "license": "Apache-2.0",
+    "licenseName": "Apache License 2.0",
+    "archived": false,
+    "desc": "Access large language models from the command-line",
+    "default_branch": "main",
+    "pushed_at": "2026-12-14T15:48:15Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "57caccaf48cd7cac0db6b8c20d38d2d24bb1e077",
+    "date": "2026-12-14T15:48:15Z",
+    "msg": "Honor conversation before_call and after_call in execute_tool_calls() (#1967)"
+   }
+  },
+  {
+   "name": "microsoft/promptflow",
+   "info": {
+    "full": "microsoft/promptflow",
+    "stars": 11295,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
+    "default_branch": "main",
+    "pushed_at": "2026-11-22T21:33:23Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "33a68c9d3cf349d7fdfad1f41969af27543c0406",
+    "date": "2026-10-19T17:31:45Z",
+    "msg": "Added deprecation notice (#4232)"
+   }
+  },
+  {
+   "name": "langfuse/langfuse",
+   "info": {
+    "full": "langfuse/langfuse",
+    "stars": 38718,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T22:28:32Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "10899e67f6aff4ae32d1a1b3bf9272452e01eac6",
+    "date": "2026-12-16T21:39:00Z",
+    "msg": "feat(web): list the organization's first five projects under Projects in the sidebar (#22301)"
+   }
+  },
+  {
+   "name": "agenta-ai/agenta",
+   "info": {
+    "full": "Agenta-AI/agenta",
+    "stars": 4995,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "Agenta is a workspace where you and your team build agents and automations.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T17:24:38Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "25f5ab1be3ad96899934e1665ca5684f76615429",
+    "date": "2026-12-16T17:20:02Z",
+    "msg": "Merge pull request #9023 from Agenta-AI/ci/workflow-token-cleanup"
+   }
+  },
+  {
+   "name": "openai/evals",
+   "info": {
+    "full": "openai/evals",
+    "stars": 19932,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+    "default_branch": "main",
+    "pushed_at": "2026-04-14T15:29:57Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+    "date": "2026-04-14T15:29:57Z",
+    "msg": "Pin pre-commit hook revisions to immutable commits (#1644)"
+   }
+  },
+  {
+   "name": "confident-ai/deepeval",
+   "info": {
+    "full": "confident-ai/deepeval",
+    "stars": 20290,
+    "license": "Apache-2.0",
+    "licenseName": "Apache License 2.0",
+    "archived": false,
+    "desc": "The LLM Evaluation Framework",
+    "default_branch": "main",
+    "pushed_at": "2026-12-15T01:50:32Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "aefa74102d0f865919349aff45f8bc67bf97c98b",
+    "date": "2026-12-15T01:50:32Z",
+    "msg": "Merge pull request #4058 from A-Vamshi/feat/realtime-test-runs"
+   }
+  },
+  {
+   "name": "567-labs/instructor",
+   "info": {
+    "full": "567-labs/instructor",
+    "stars": 14194,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "structured outputs for llms ",
+    "default_branch": "main",
+    "pushed_at": "2026-12-14T22:49:08Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "b01fff4e01ecab2bdcea6ad24e795bc3f549b89d",
+    "date": "2026-11-26T20:07:25Z",
+    "msg": "docs: improve search metadata and clarify Python guides (#3130)"
+   }
+  },
+  {
+   "name": "dottxt-ai/outlines",
+   "info": {
+    "full": "dottxt-ai/outlines",
+    "stars": 16055,
+    "license": "Apache-2.0",
+    "licenseName": "Apache License 2.0",
+    "archived": false,
+    "desc": "Structured Outputs",
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T20:01:07Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "38a453c85ec108ab2e4e90c0323b94bebc386f06",
+    "date": "2026-11-25T13:14:58Z",
+    "msg": "Link the live Tool-call Index from the top of README.md (#2106)"
+   }
+  },
+  {
+   "name": "stanfordnlp/dspy",
+   "info": {
+    "full": "stanfordnlp/dspy",
+    "stars": 39552,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "DSPy: The framework for programming—not prompting—language models",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T00:20:27Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "f1b0fb5ce239916654423297555ea364bb83818e",
+    "date": "2026-12-15T00:28:03Z",
+    "msg": "chore(dspy): replace orjson with the standard library json module (#11093)"
+   }
+  },
+  {
+   "name": "microsoft/prompty",
+   "info": {
+    "full": "microsoft/prompty",
+    "stars": 1288,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Prompty makes it easy to create, manage, debug, and evaluate LLM prompts for your AI applications.  Prompty is an asset class and format for LLM prompts designed to enhance observability, understandability, and portability for developers. ",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T23:52:19Z",
+    "lang": "Rust"
+   },
+   "commit": {
+    "sha": "a84103125ea61f94d460a22760d17d2293b7c539",
+    "date": "2026-12-16T19:26:24Z",
+    "msg": "chore(release): prepare Python, Rust, TypeScript, and C# 2.1.1 (#614)"
+   }
+  },
+  {
+   "name": "f/awesome-chatgpt-prompts",
+   "info": {
+    "full": "f/prompts.chat",
+    "stars": 180166,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-16T08:24:02Z",
+    "lang": "MDX"
+   },
+   "commit": {
+    "sha": "0b5fb18b0302d9d49e22eb5b7c9ab071885bf468",
+    "date": "2026-12-14T09:30:28Z",
+    "msg": "feat(models): offer MiniMax Flash and M4 in compatibility choices (#1286)"
+   }
+  },
+  {
+   "name": "dair-ai/Prompt-Engineering-Guide",
+   "info": {
+    "full": "dair-ai/Prompt-Engineering-Guide",
+    "stars": 80859,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+    "default_branch": "main",
+    "pushed_at": "2026-03-11T20:09:13Z",
+    "lang": "MDX"
+   },
+   "commit": {
+    "sha": "57673726396dd94acb23bdb1e67f27c78ee85a8e",
+    "date": "2026-03-11T20:07:25Z",
+    "msg": "Update announcement bar CTA to DAIR Academy and clean up repo"
+   }
+  },
+  {
+   "name": "n8n-io/n8n",
+   "info": {
+    "full": "n8n-io/n8n",
+    "stars": 214381,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "default_branch": "master",
+    "pushed_at": "2026-12-17T01:58:36Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "2a1e4899afe1d80ff17228bb7c1abfc86150a337",
+    "date": "2026-12-17T00:36:11Z",
+    "msg": "feat(core): Add the Gmail provider to the TypeScript AI Gym, part 1 (no-changelog) (#47910)"
+   }
+  },
+  {
+   "name": "activepieces/activepieces",
+   "info": {
+    "full": "activepieces/activepieces",
+    "stars": 26148,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T02:06:32Z",
+    "lang": "TypeScript"
+   },
+   "commit": {
+    "sha": "5bb0f4a575bbe2dd4e0ee761751cc8a71a051278",
+    "date": "2026-12-16T22:01:56Z",
+    "msg": "feat: New translation files (#18440)"
+   }
+  },
+  {
+   "name": "google/zx",
+   "info": {
+    "full": "google/zx",
+    "stars": 45894,
+    "license": "Apache-2.0",
+    "licenseName": "Apache License 2.0",
+    "archived": false,
+    "desc": "A tool for writing better scripts",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T21:43:44Z",
+    "lang": "JavaScript"
+   },
+   "commit": {
+    "sha": "3b04a6ae3e34b1a7ee6b925f1efcceb901f0d8a5",
+    "date": "2026-11-05T11:24:02Z",
+    "msg": "chore: update `@webpod/ps` to v1.3.0 (#1546)"
+   }
+  },
+  {
+   "name": "braintrustdata/autoevals",
+   "info": {
+    "full": "braintrustdata/autoevals",
+    "stars": 1100,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-14T15:13:55Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "35c7e7d26d926f2d73893bf6437f6686047fd9e3",
+    "date": "2026-12-13T02:39:28Z",
+    "msg": "chore: bump autoevals to 0.6.2 (#315)"
+   }
+  },
+  {
+   "name": "handlebars-lang/handlebars.js",
+   "info": {
+    "full": "handlebars-lang/handlebars.js",
+    "stars": 18696,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Minimal templating on steroids.",
+    "default_branch": "master",
+    "pushed_at": "2026-10-06T20:39:21Z",
+    "lang": "JavaScript"
+   },
+   "commit": {
+    "sha": "13a7a679910d2adbfe7f6fad61ce8f98426b0378",
+    "date": "2026-06-24T23:40:45Z",
+    "msg": "Fix noEscape numeric values being added instead of concatenated (#2167)"
+   }
+  },
+  {
+   "name": "BerriAI/litellm",
+   "info": {
+    "full": "BerriAI/litellm",
+    "stars": 65160,
+    "license": "NOASSERTION",
+    "licenseName": "Other",
+    "archived": false,
+    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T02:14:44Z",
+    "lang": "Python"
+   },
+   "commit": {
+    "sha": "add8f700baa41e8a8e45b5f307d08101b97827c2",
+    "date": "2026-12-17T02:11:10Z",
+    "msg": "revert: send provider response headers on bridged /v1/messages, generateContent, and Interactions (#"
+   }
+  },
+  {
+   "name": "ollama/ollama",
+   "info": {
+    "full": "ollama/ollama",
+    "stars": 190402,
+    "license": "MIT",
+    "licenseName": "MIT License",
+    "archived": false,
+    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T02:08:37Z",
+    "lang": "Go"
+   },
+   "commit": {
+    "sha": "9b5190cc414ee348de2a31ce64d61138355edd1a",
+    "date": "2026-12-17T00:45:42Z",
+    "msg": "model/parsers: return unparsed qwen tool calls as content without tools (#20597)"
+   }
+  }
+ ]
+}
