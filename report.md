@@ -297,5 +297,7 @@ promptfoo 的「提示词 × 用例 × 断言」矩阵。网页评估器、Pytho
 | t6 页面工具（Playwright Chromium） | 21/21 | trials/t6_out.json |
 | axe 无障碍检查 | critical 0、serious 0（axe-core 4.14.1） | trials/t6_out.json |
 | 手机宽度 375 px 不溢出 | 页面宽 375 px / 视口 375 px | trials/t6_out.json |
+| 线上 curl HEAD | 82/82 个已发布文件返回 200 | trials/head_check.json |
+| 线上页面复测（同一套 t6） | 21/21；axe critical / serious 合计 0 | trials/t6_live_out.json |
 | 用你自己的模型跑 10 条用例 | 受限，等你来跑 | — |
 | 真实销售数据 | 没有。价格都是建议值 | — |

@@ -1,0 +1,339 @@
+{
+ "at": "2026-12-17T10:37:39+08:00",
+ "base": "https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/",
+ "method": "curl -I，每秒最多 4 个请求",
+ "summary": {
+  "files": 82,
+  "ok200": 82
+ },
+ "rows": [
+  {
+   "code": "200",
+   "path": ".nojekyll"
+  },
+  {
+   "code": "200",
+   "path": "LICENSE"
+  },
+  {
+   "code": "200",
+   "path": "README.md"
+  },
+  {
+   "code": "200",
+   "path": "_content.py"
+  },
+  {
+   "code": "200",
+   "path": "_gen_site.py"
+  },
+  {
+   "code": "200",
+   "path": "_sections.py"
+  },
+  {
+   "code": "200",
+   "path": "app.js"
+  },
+  {
+   "code": "200",
+   "path": "index.html"
+  },
+  {
+   "code": "200",
+   "path": "iterations/ROUND_LOG.md"
+  },
+  {
+   "code": "200",
+   "path": "iterations/do_rounds.py"
+  },
+  {
+   "code": "200",
+   "path": "iterations/rounds.json"
+  },
+  {
+   "code": "200",
+   "path": "lib/promptkit-core.js"
+  },
+  {
+   "code": "200",
+   "path": "media/branch.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-01.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-02.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-03.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-04.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-05.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-06.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-07.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-08.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-09.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-10.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-11.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-12.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-13.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-14.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-15.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-16.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-17.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-18.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-19.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/repo-20.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/scores.svg"
+  },
+  {
+   "code": "200",
+   "path": "media/tests.svg"
+  },
+  {
+   "code": "200",
+   "path": "report.md"
+  },
+  {
+   "code": "200",
+   "path": "samples/ranked-repos.json"
+  },
+  {
+   "code": "200",
+   "path": "samples/raw-info.json"
+  },
+  {
+   "code": "200",
+   "path": "samples/readme-excerpts.json"
+  },
+  {
+   "code": "200",
+   "path": "samples/toolbox.json"
+  },
+  {
+   "code": "200",
+   "path": "scripts/README.md"
+  },
+  {
+   "code": "200",
+   "path": "scripts/batch_run.sh"
+  },
+  {
+   "code": "200",
+   "path": "scripts/check_outputs.py"
+  },
+  {
+   "code": "200",
+   "path": "scripts/compete_assertions.json"
+  },
+  {
+   "code": "200",
+   "path": "scripts/compete_cases.csv"
+  },
+  {
+   "code": "200",
+   "path": "scripts/compete_outputs.sample.jsonl"
+  },
+  {
+   "code": "200",
+   "path": "scripts/compete_prompt.txt"
+  },
+  {
+   "code": "200",
+   "path": "scripts/llm_compete_template.yaml"
+  },
+  {
+   "code": "200",
+   "path": "scripts/promptfooconfig.yaml"
+  },
+  {
+   "code": "200",
+   "path": "scripts/render_prompts.py"
+  },
+  {
+   "code": "200",
+   "path": "styles.css"
+  },
+  {
+   "code": "200",
+   "path": "trials/first_run_findings.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/svgshot.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/t1_core.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/t1_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t2_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t2_scripts.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/compete_prompt.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/fabric_U.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/fabric_custom.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/fabric_dry.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/fabric_real.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/llm_ascii.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/llm_ascii.yaml"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/llm_cjk.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/llm_compete_template.yaml"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/llm_fixed.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/pf_log.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/pf_neg.yaml"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/pf_neg_log.txt"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/pf_neg_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/pf_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3/promptfooconfig.yaml"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3_collect.py"
+  },
+  {
+   "code": "200",
+   "path": "trials/t3_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t4_libs.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/t4_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t5_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t5_scale.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/t6_out.json"
+  },
+  {
+   "code": "200",
+   "path": "trials/t6_page.mjs"
+  },
+  {
+   "code": "200",
+   "path": "trials/tools/package.json"
+  }
+ ]
+}
