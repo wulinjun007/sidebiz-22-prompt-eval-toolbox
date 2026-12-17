@@ -1,0 +1,5 @@
+ Requested Model = 
+ Default Model = 
+ Default Vendor = .
+
+please run 'fabric --setup' and select default model and vendor

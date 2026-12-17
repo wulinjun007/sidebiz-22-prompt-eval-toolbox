@@ -1,0 +1,9 @@
+description: 负样本
+prompts:
+  - file://compete_prompt.txt
+providers:
+  - echo
+tests:
+  - vars: { 产品名: 车型甲, 资料: "x" }
+    assert:
+      - { type: contains, value: 这句话不在模板里 }

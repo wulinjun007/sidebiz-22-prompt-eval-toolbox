@@ -1,0 +1,176 @@
+{
+ "summary": {
+  "checks": 30,
+  "passed": 30,
+  "negative": 9,
+  "perTemplate": {
+   "compete": {
+    "A": 5,
+    "B": 3,
+    "C": 4
+   },
+   "match": {
+    "J1": 4,
+    "J2": 3,
+    "J3": 3
+   },
+   "copy": {
+    "P1": 4,
+    "P2": 4
+   }
+  },
+  "at": "2026-12-17T02:32:42.159Z"
+ },
+ "checks": [
+  {
+   "name": "extractVars 去重且保序",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "render 用默认值",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "render 空白算缺值（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "parseCSV 引号内逗号和换行",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "parseCSV 双引号转义",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "parseCSV 去 BOM",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "lint 首发模板四项全过",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "lint 空模板报没有变量（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "regex 写错不抛异常（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "score_range 写法错（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "score_range 找全角冒号",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "score_range 超范围（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "sections 顺序错算失败（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "json_keys 非 JSON（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "not_regex：批评里引用原词不算违规",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "not_regex：改写里还有原词（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "未知断言类型（负样本）",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "compete/A 通过 5 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "compete/B 通过 3 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "compete/C 通过 4 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "compete 用例全部渲染无缺变量",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "match/J1 通过 4 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "match/J2 通过 3 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "match/J3 通过 3 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "match 用例全部渲染无缺变量",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "copy/P1 通过 4 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "copy/P2 通过 4 项",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "copy 用例全部渲染无缺变量",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "toCSV 转义逗号和引号",
+   "pass": true,
+   "negative": false
+  },
+  {
+   "name": "toMarkdown 竖线转义",
+   "pass": true,
+   "negative": false
+  }
+ ]
+}

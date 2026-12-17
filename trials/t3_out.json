@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-17T10:20:27+08:00",
+ "items": [
+  {
+   "repo": "promptfoo/promptfoo",
+   "version": "0.128.0",
+   "status": "实测通过",
+   "what": "echo 提供方（不调用模型）跑竞品整理卡 2 条用例；另跑 1 条故意失败的负样本",
+   "result": {
+    "passed": 2,
+    "failed": 0,
+    "errors": 0,
+    "negativeFailedAsExpected": true
+   },
+   "limit": "真实模型评估需要你自己的 key：受限"
+  },
+  {
+   "repo": "simonw/llm",
+   "version": "0.38 + llm-echo 0.5",
+   "status": "实测通过",
+   "what": "llm 模板 + echo 模型渲染竞品整理卡；检查 SQLite 日志",
+   "result": {
+    "cjkVarError": true,
+    "asciiVarRendered": true,
+    "leftoverDollar": false,
+    "logsDb": true
+   },
+   "limit": "真实模型调用需要你自己的 key：受限"
+  },
+  {
+   "repo": "danielmiessler/Fabric",
+   "version": "v1.4.610（go install）",
+   "status": "实测受限",
+   "what": "fabric -U 下载模式库；--dry-run 查看 summarize 和自建 hmi_compete_card 模式会发出的请求",
+   "result": {
+    "patternsDownloaded": 267,
+    "dryRunSummarize": true,
+    "customPatternDryRun": true,
+    "realCallNeedsSetup": true
+   },
+   "limit": "调用模型要先 fabric --setup 选模型和填 key：受限"
+  }
+ ],
+ "summary": {
+  "tested": 3,
+  "passed": 2,
+  "limited": 1
+ }
+}

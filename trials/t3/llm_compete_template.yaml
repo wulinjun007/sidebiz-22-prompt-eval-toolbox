@@ -1,0 +1,18 @@
+# simonw/llm 的模板文件。安装：llm templates path 查看模板目录，把本文件放进去，或用 -t 指定路径。
+# 用法：llm -t ./llm_compete_template.yaml -p product "车型甲 语音助手" -p notes "$(cat notes.txt)" -m <你的模型>
+# 变量名只能用英文：llm 用 Python string.Template，$产品名 这类中文变量会报 Invalid placeholder（t3 实测）。
+# 调用真实模型需要你自己配置 key（llm keys set ...），本工具包不读取、不保存任何 key。
+system: 你是智能座舱 HMI 竞品分析助理。只根据用户给的资料整理，资料里找不到的项写「未知」。
+prompt: |
+  产品：$product
+  资料：
+  """
+  $notes
+  """
+  输出格式（Markdown，按顺序）：
+  ## 一句话定位
+  ## 核心功能
+  ## 交互流程
+  ## 异常处理
+  ## 资料出处
+  每条结论后用（资料第 N 句）标出处；不确定时写「未知」。

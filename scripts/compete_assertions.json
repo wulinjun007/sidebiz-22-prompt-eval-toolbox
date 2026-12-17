@@ -1,0 +1,22 @@
+[
+ {
+  "type": "sections",
+  "value": "一句话定位,核心功能,交互流程,异常处理,资料出处"
+ },
+ {
+  "type": "regex",
+  "value": "（资料第 ?\\d+ ?句）"
+ },
+ {
+  "type": "not_contains",
+  "value": "据统计"
+ },
+ {
+  "type": "max_chars",
+  "value": "900"
+ },
+ {
+  "type": "no_placeholder",
+  "value": ""
+ }
+]

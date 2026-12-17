@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/t3/../tools/llmvenv/bin/llm", line 10, in <module>
+    sys.exit(cli())
+             ^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/click/core.py", line 1653, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/click/core.py", line 1560, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/click/core.py", line 2054, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/click/core.py", line 1414, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/click/core.py", line 911, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/llm/cli.py", line 981, in prompt
+    prompt, system = _apply_template(template_obj, prompt, params, system)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/llm/cli.py", line 445, in _apply_template
+    template_prompt, template_system = template.evaluate(input_, params)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/llm/templates.py", line 58, in evaluate
+    prompt = self.interpolate(self.prompt, params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/tools/llmvenv/lib/python3.11/site-packages/llm/templates.py", line 84, in interpolate
+    return string_template.substitute(**params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/box/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/string.py", line 121, in substitute
+    return self.pattern.sub(convert, self.template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/box/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/string.py", line 118, in convert
+    self._invalid(mo)
+  File "/home/box/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/string.py", line 101, in _invalid
+    raise ValueError('Invalid placeholder in string: line %d, col %d' %
+ValueError: Invalid placeholder in string: line 1, col 4

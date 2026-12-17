@@ -1,0 +1,473 @@
+{
+  "evalId": "eval-6J0-2026-12-17T02:19:18",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-17T02:19:18.760Z",
+    "prompts": [
+      {
+        "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+        "label": "compete_prompt.txt: 你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+        "id": "ae9c9b0c273ccb4c599cd38bca01981ee68d2e0e6f57ff7db254da23c6b0b782",
+        "provider": "echo",
+        "metrics": {
+          "score": 2,
+          "testPassCount": 2,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 5,
+          "assertFailCount": 0,
+          "totalLatencyMs": 7,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 2,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "车型甲 语音助手"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "!/\\{\\{/.test(output)"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains",
+                "value": "资料出处"
+              }
+            }
+          ]
+        },
+        "id": "2d4f83c4-7fae-429e-a9be-7e1afae1d4c6",
+        "latencyMs": 4,
+        "namedScores": {},
+        "prompt": {
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "label": "compete_prompt.txt: 你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "config": {}
+        },
+        "promptId": "ae9c9b0c273ccb4c599cd38bca01981ee68d2e0e6f57ff7db254da23c6b0b782",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "vars": {
+            "产品名": "车型甲 语音助手",
+            "资料": "1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "车型甲 语音助手"
+            },
+            {
+              "type": "javascript",
+              "value": "!/\\{\\{/.test(output)"
+            },
+            {
+              "type": "icontains",
+              "value": "资料出处"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "产品名": "车型甲 语音助手",
+          "资料": "1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "未知"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "output.length < 1200"
+              }
+            }
+          ]
+        },
+        "id": "1fd693e6-1e05-484d-8002-d8ce3d992769",
+        "latencyMs": 3,
+        "namedScores": {},
+        "prompt": {
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型丙 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 官方只公布了唤醒词。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "label": "compete_prompt.txt: 你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "config": {}
+        },
+        "promptId": "ae9c9b0c273ccb4c599cd38bca01981ee68d2e0e6f57ff7db254da23c6b0b782",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型丙 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 官方只公布了唤醒词。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型丙 语音助手\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n1. 官方只公布了唤醒词。\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "vars": {
+            "产品名": "车型丙 语音助手",
+            "资料": "1. 官方只公布了唤醒词。"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "未知"
+            },
+            {
+              "type": "javascript",
+              "value": "output.length < 1200"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "产品名": "车型丙 语音助手",
+          "资料": "1. 官方只公布了唤醒词。"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 2,
+      "failures": 0,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 0,
+        "completion": 0,
+        "cached": 0,
+        "total": 0,
+        "numRequests": 2,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 40,
+      "evaluationDurationMs": 40
+    }
+  },
+  "config": {
+    "tags": {},
+    "description": "竞品整理卡 · 模板渲染检查",
+    "prompts": [
+      "file:///workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/t3/compete_prompt.txt"
+    ],
+    "providers": [
+      "echo"
+    ],
+    "tests": [
+      {
+        "vars": {
+          "产品名": "车型甲 语音助手",
+          "资料": "1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "车型甲 语音助手"
+          },
+          {
+            "type": "javascript",
+            "value": "!/\\{\\{/.test(output)"
+          },
+          {
+            "type": "icontains",
+            "value": "资料出处"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "产品名": "车型丙 语音助手",
+          "资料": "1. 官方只公布了唤醒词。"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "未知"
+          },
+          {
+            "type": "javascript",
+            "value": "output.length < 1200"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "outputPath": [
+      "pf_out.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {},
+    "defaultTest": {
+      "vars": {}
+    },
+    "basePath": "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/t3"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.128.0",
+    "nodeVersion": "v24.22.1",
+    "platform": "linux",
+    "arch": "x64",
+    "exportedAt": "2026-12-17T02:19:18.986Z",
+    "evaluationCreatedAt": "2026-12-17T02:19:18.760Z"
+  },
+  "vars": [
+    "产品名",
+    "资料"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false,
+    "providerSelectorMode": "runtime-first"
+  }
+}

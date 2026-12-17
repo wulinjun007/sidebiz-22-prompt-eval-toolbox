@@ -1,0 +1,25 @@
+// t4：两个可直接嵌进网页的库（mustache.js、ajv）实测，看能否替代自写代码
+import { createRequire } from "module"; import fs from "fs";
+const require = createRequire(new URL("./tools/package.json", import.meta.url));
+const Mustache = require("mustache"); const Ajv = require("ajv");
+const TB = JSON.parse(fs.readFileSync(new URL("../samples/toolbox.json", import.meta.url)));
+const checks = []; const ok = (n, c, x) => checks.push({ name: n, pass: !!c, ...(x || {}) });
+const out1 = Mustache.render("产品：{{产品名}}", { 产品名: "车型甲" });
+ok("mustache：中文变量名可渲染", out1 === "产品：车型甲", { got: out1 });
+const out2 = Mustache.render("资料：{{资料}}", { 资料: "A & B <x>" });
+ok("mustache：{{ }} 默认做 HTML 转义（提示词里不想要）", out2 === "资料：A &amp; B &lt;x&gt;", { got: out2 });
+const out3 = Mustache.render("资料：{{{资料}}}", { 资料: "A & B <x>" });
+ok("mustache：三重括号不转义", out3 === "资料：A & B <x>");
+const out4 = Mustache.render("{{缺}}", {});
+ok("mustache：缺变量静默变空串（不报错，需要自己查）", out4 === "");
+const schema = { type: "object", required: ["匹配度", "命中", "缺口", "建议"], properties: { 匹配度: { type: "integer", minimum: 0, maximum: 100 }, 命中: { type: "array" }, 缺口: { type: "array" }, 建议: { type: "array", maxItems: 3 } } };
+const v = new Ajv({ allErrors: true }).compile(schema);
+const so = TB.templates.find(t => t.id === "match").sample_outputs;
+ok("ajv：J1 通过 schema", v(JSON.parse(so.J1)));
+const j2 = v(JSON.parse(so.J2));
+ok("ajv：J2 匹配度 120 被拦下（负样本）", !j2 && v.errors.some(e => e.instancePath.includes("匹配度")), { negative: true, err: v.errors && v.errors[0].message });
+const passed = checks.filter(c => c.pass).length;
+const ver = { mustache: require("mustache/package.json").version, ajv: require("ajv/package.json").version };
+fs.writeFileSync(new URL("./t4_out.json", import.meta.url), JSON.stringify({ summary: { checks: checks.length, passed, versions: ver, at: new Date().toISOString() }, checks }, null, 1));
+console.log("t4", passed + "/" + checks.length, JSON.stringify(ver));
+for (const c of checks) if (!c.pass) console.log("FAIL", c.name, c.got);

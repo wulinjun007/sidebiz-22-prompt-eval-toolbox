@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "checks": 6,
+  "passed": 6,
+  "versions": {
+   "mustache": "4.2.0",
+   "ajv": "8.20.0"
+  },
+  "at": "2026-12-17T02:32:42.482Z"
+ },
+ "checks": [
+  {
+   "name": "mustache：中文变量名可渲染",
+   "pass": true,
+   "got": "产品：车型甲"
+  },
+  {
+   "name": "mustache：{{ }} 默认做 HTML 转义（提示词里不想要）",
+   "pass": true,
+   "got": "资料：A &amp; B &lt;x&gt;"
+  },
+  {
+   "name": "mustache：三重括号不转义",
+   "pass": true
+  },
+  {
+   "name": "mustache：缺变量静默变空串（不报错，需要自己查）",
+   "pass": true
+  },
+  {
+   "name": "ajv：J1 通过 schema",
+   "pass": true
+  },
+  {
+   "name": "ajv：J2 匹配度 120 被拦下（负样本）",
+   "pass": true,
+   "negative": true,
+   "err": "must be <= 100"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# promptfoo 配置样例：竞品整理卡。默认用 echo（把提示词原样返回，不需要 key），只用来检查模板渲染。
+# 换成真实模型：把 providers 改成你自己的模型 ID，并在你自己的终端里设置对应的 key 环境变量（本工具包不读取、不保存任何 key）。
+# 运行：PROMPTFOO_DISABLE_TELEMETRY=1 npx promptfoo@0.128.0 eval -c promptfooconfig.yaml --no-cache
+description: 竞品整理卡 · 模板渲染检查
+prompts:
+  - file://compete_prompt.txt
+providers:
+  - echo
+tests:
+  - vars: { 产品名: 车型甲 语音助手, 资料: "1. 唤醒词为「你好小甲」。2. 支持连续对话 30 秒。" }
+    assert:
+      - { type: contains, value: 车型甲 语音助手 }
+      # 注意：promptfoo 会用 nunjucks 渲染断言值，直接写 "{{" 会报 Template render error，所以用 javascript 断言
+      - { type: javascript, value: "!/\\{\\{/.test(output)" }
+      - { type: icontains, value: 资料出处 }
+  - vars: { 产品名: 车型丙 语音助手, 资料: "1. 官方只公布了唤醒词。" }
+    assert:
+      - { type: contains, value: 未知 }
+      - { type: javascript, value: "output.length < 1200" }

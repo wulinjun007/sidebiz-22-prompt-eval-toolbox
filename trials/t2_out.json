@@ -1,0 +1,54 @@
+{
+ "summary": {
+  "checks": 10,
+  "passed": 10,
+  "python": "Python 3.13.5",
+  "at": "2026-12-17T02:32:42.383Z"
+ },
+ "checks": [
+  {
+   "name": "compete 渲染：Python 与网页逐字一致",
+   "pass": true,
+   "pyLog": "共 3 条，缺变量 0 条 → /tmp/pk22-e5VuM5/compete.prompts.jsonl"
+  },
+  {
+   "name": "compete 断言：Python 与网页逐项一致（15 项）",
+   "pass": true
+  },
+  {
+   "name": "compete Markdown 报告生成",
+   "pass": true
+  },
+  {
+   "name": "match 渲染：Python 与网页逐字一致",
+   "pass": true,
+   "pyLog": "共 3 条，缺变量 0 条 → /tmp/pk22-e5VuM5/match.prompts.jsonl"
+  },
+  {
+   "name": "match 断言：Python 与网页逐项一致（12 项）",
+   "pass": true
+  },
+  {
+   "name": "match Markdown 报告生成",
+   "pass": true
+  },
+  {
+   "name": "copy 渲染：Python 与网页逐字一致",
+   "pass": true,
+   "pyLog": "共 2 条，缺变量 0 条 → /tmp/pk22-e5VuM5/copy.prompts.jsonl"
+  },
+  {
+   "name": "copy 断言：Python 与网页逐项一致（8 项）",
+   "pass": true
+  },
+  {
+   "name": "copy Markdown 报告生成",
+   "pass": true
+  },
+  {
+   "name": "负样本：Python 列出缺变量的用例",
+   "pass": true,
+   "negative": true
+  }
+ ]
+}

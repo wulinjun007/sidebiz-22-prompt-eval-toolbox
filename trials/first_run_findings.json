@@ -1,0 +1,34 @@
+[
+ {
+  "round": "首轮",
+  "test": "t1 copy/P1",
+  "expected": "4/4",
+  "got": "3/4",
+  "cause": "not_contains「赋能」检查整段输出；P1 的「问题」小节在批评原文时引用了「赋能」，被判违规。断言本身写错了，不是输出有问题。",
+  "fix": "新增 not_regex 断言（网页和 Python 同步），作品集模板改为只查「改写：」那一行：改写[:：][^\\n]*赋能；t1 加 2 条测试（含 1 个负样本）。"
+ },
+ {
+  "round": "首轮",
+  "test": "t3 promptfoo 用例 1",
+  "expected": "通过",
+  "got": "error：Template render error（expected expression, got end of file）",
+  "cause": "promptfoo 会用 nunjucks 渲染断言的 value；not-contains 的值写成 \"{{\" 被当成模板语法。",
+  "fix": "改成 javascript 断言 !/\\{\\{/.test(output)，并在 promptfooconfig.yaml 里加注释。"
+ },
+ {
+  "round": "首轮",
+  "test": "t3 simonw/llm 模板",
+  "expected": "渲染出产品名和资料",
+  "got": "ValueError: Invalid placeholder in string: line 1, col 4",
+  "cause": "llm 模板用 Python string.Template，变量名只认 ASCII；$产品名 不合法。",
+  "fix": "llm_compete_template.yaml 的变量改成 $product / $notes，并在文件里写明原因；同一模板改用英文变量后 echo 模型渲染成功。"
+ },
+ {
+  "round": "首轮",
+  "test": "t6 页面工具",
+  "expected": "点「检查」后显示 3 条结果",
+  "got": "30 秒超时，结果区为空，提示「先渲染用例」",
+  "cause": "切换模板时先渲染了输出框，随后又把输出框清空，第 3 步一直是空的。",
+  "fix": "把清空结果的语句挪到渲染之前；t6 重跑。"
+ }
+]

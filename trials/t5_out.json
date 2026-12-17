@@ -1,0 +1,51 @@
+{
+ "summary": {
+  "runs": [
+   {
+    "cases": 100,
+    "assertions": 5,
+    "evalMs": 1,
+    "csvMs": 4,
+    "csvKB": 41
+   },
+   {
+    "cases": 1000,
+    "assertions": 5,
+    "evalMs": 4,
+    "csvMs": 4,
+    "csvKB": 419
+   },
+   {
+    "cases": 10000,
+    "assertions": 5,
+    "evalMs": 29,
+    "csvMs": 63,
+    "csvKB": 4286
+   }
+  ],
+  "redos": [
+   {
+    "len": 16,
+    "ms": 8
+   },
+   {
+    "len": 20,
+    "ms": 26
+   },
+   {
+    "len": 22,
+    "ms": 86
+   },
+   {
+    "len": 24,
+    "ms": 327
+   }
+  ],
+  "csvParse": {
+   "rows": 20000,
+   "ms": 33
+  },
+  "node": "v24.22.1",
+  "at": "2026-12-17T02:32:43.118Z"
+ }
+}

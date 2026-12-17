@@ -1,0 +1,281 @@
+{
+  "evalId": "eval-b36-2026-12-17T02:19:20",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-17T02:19:20.761Z",
+    "prompts": [
+      {
+        "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+        "label": "compete_prompt.txt: 你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+        "id": "ae9c9b0c273ccb4c599cd38bca01981ee68d2e0e6f57ff7db254da23c6b0b782",
+        "provider": "echo",
+        "metrics": {
+          "score": 0,
+          "testPassCount": 0,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 0,
+          "assertFailCount": 1,
+          "totalLatencyMs": 4,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "error": "Expected output to contain \"这句话不在模板里\"",
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "Expected output to contain \"这句话不在模板里\"",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Expected output to contain \"这句话不在模板里\"",
+              "assertion": {
+                "type": "contains",
+                "value": "这句话不在模板里"
+              }
+            }
+          ]
+        },
+        "id": "22c9198b-e1ea-40ce-b386-6c698acc3664",
+        "latencyMs": 4,
+        "namedScores": {},
+        "prompt": {
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\nx\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "label": "compete_prompt.txt: 你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：{{产品名}}\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\n{{资料}}\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "config": {}
+        },
+        "promptId": "ae9c9b0c273ccb4c599cd38bca01981ee68d2e0e6f57ff7db254da23c6b0b782",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\nx\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "raw": "你是智能座舱 HMI 竞品分析助理。只根据下面「资料」整理，不补充资料里没有的信息；资料里找不到的项写「未知」。\n产品：车型甲\n关注维度：功能、交互流程、异常处理\n资料：\n\"\"\"\nx\n\"\"\"\n输出格式（Markdown，按顺序）：\n## 一句话定位\n## 核心功能\n## 交互流程\n## 异常处理\n## 资料出处\n每条结论后用（资料第 N 句）标出处；不确定时写「未知」。",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 0,
+        "success": false,
+        "testCase": {
+          "vars": {
+            "产品名": "车型甲",
+            "资料": "x"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "这句话不在模板里"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "产品名": "车型甲",
+          "资料": "x"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      }
+    ],
+    "stats": {
+      "successes": 0,
+      "failures": 1,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 0,
+        "completion": 0,
+        "cached": 0,
+        "total": 0,
+        "numRequests": 1,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 39,
+      "evaluationDurationMs": 39
+    }
+  },
+  "config": {
+    "tags": {},
+    "description": "负样本",
+    "prompts": [
+      "file:///workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/t3/compete_prompt.txt"
+    ],
+    "providers": [
+      "echo"
+    ],
+    "tests": [
+      {
+        "vars": {
+          "产品名": "车型甲",
+          "资料": "x"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "这句话不在模板里"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "outputPath": [
+      "pf_neg_out.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {},
+    "defaultTest": {
+      "vars": {}
+    },
+    "basePath": "/workspace/sidebiz-sites/22-prompt-eval-toolbox/trials/t3"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.128.0",
+    "nodeVersion": "v24.22.1",
+    "platform": "linux",
+    "arch": "x64",
+    "exportedAt": "2026-12-17T02:19:20.972Z",
+    "evaluationCreatedAt": "2026-12-17T02:19:20.761Z"
+  },
+  "vars": [
+    "产品名",
+    "资料"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false,
+    "providerSelectorMode": "runtime-first"
+  }
+}
