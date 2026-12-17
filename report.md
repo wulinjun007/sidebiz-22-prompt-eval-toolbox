@@ -1,4 +1,4 @@
-# 方向 22｜AI 提示词 + 自动化小脚本工具箱：翻牌评估台 — 完整报告
+# 方向 22｜AI 提示词 + 自动化小脚本工具箱：提示词评估台 — 完整报告
 
 在线页面：https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/
 仓库：https://github.com/wulinjun007/sidebiz-22-prompt-eval-toolbox
@@ -153,15 +153,13 @@
 - **simonw/llm**（0.38 + llm-echo 0.5）· 实测通过：llm 模板 + echo 模型渲染竞品整理卡；检查 SQLite 日志。结果：{"cjkVarError": true, "asciiVarRendered": true, "leftoverDollar": false, "logsDb": true}。限制：真实模型调用需要你自己的 key：受限
 - **danielmiessler/Fabric**（v1.4.610（go install））· 实测受限：fabric -U 下载模式库；--dry-run 查看 summarize 和自建 hmi_compete_card 模式会发出的请求。结果：{"patternsDownloaded": 267, "dryRunSummarize": true, "customPatternDryRun": true, "realCallNeedsSetup": true}。限制：调用模型要先 fabric --setup 选模型和填 key：受限
 
-重跑：`cd trials && node t1_core.mjs && node t2_scripts.mjs && node t4_libs.mjs && node t5_scale.mjs && python3 t3_collect.py`（t3 的原始命令见 trials/t3/ 下的日志和 scripts/ 里的配置）
-
 ### 三分支
 
-见 media/branch.svg：正常 → 人工抽查；超时 → 重试 1 次，仍失败算未通过；人工退回 → 改模板或加断言，整批重跑。
+正常 → 全部通过 → 导出报告 → 人工抽查；超时 → 调用超时 / 失败 → 重试 1 次，仍失败算未通过；人工退回 → 抽查发现问题 → 改模板或加断言 → 整批重跑。
 
 ### 最值得移植的机制
 
-promptfoo 的「提示词 × 用例 × 断言」矩阵。网页评估器、Python 脚本、promptfoo 配置共用同一组断言。补充：Fabric 的一个任务一个文件夹；simonw/llm 的本地日志。
+promptfoo 的「提示词 × 用例 × 断言」矩阵；Fabric 的「一个任务一个文件夹」；simonw/llm 的本地日志。
 
 ### 首轮失败与修复
 
@@ -203,8 +201,35 @@ promptfoo 的「提示词 × 用例 × 断言」矩阵。网页评估器、Pytho
 - 翻牌评估台：选模板 → 填 CSV 用例 → 渲染提示词 → 贴回输出 → 断言检查 → 导出 CSV / Markdown / JSON。
 - 调用模型：受限（需要你自己的 key，页面不读取凭据）。
 - 脚本：scripts/ 下 9 个文件，见 scripts/README.md。
-- AI 生成图 3 张：压缩版以 data URI 内嵌在 index.html（推送通道只支持文本），原图保存在本地 media/hero-ai.jpg、media/desk-ai.jpg、media/cockpit-ai.jpg，没有推送；页面上都标了「AI 生成」。截图（screenshots/*.png）同样只在本地。
+- 视觉：Apple Keynote / appleslides.com 式单页叙事与 bento 网格；数据可视化全部由 HTML / CSS / SVG 手写，无 AI 生成图片，无外链图片。
 - 发布：main 和 gh-pages 两个分支，Pages 从 gh-pages 分支发布，不用 Actions。
+
+## 全球坐标：18 个开源项目与 4 条标准
+
+查询时间 2026-12-17 23:08（上海时间），来源：GitHub REST API，原始记录 `samples/global-info.json`。
+
+| 层次 | 项目 | 星数 | 所在地 | 许可证 | 最近提交 | 对 22 的用法 |
+|---|---|---|---|---|---|---|
+| 基准评测 | EleutherAI/lm-evaluation-harness | 14,691 | 美国 · 非营利 | MIT | 2026-12-16 | 模型基准测试的事实标准工具之一，偏底层能力而非业务输出 |
+| 基准评测 | open-compass/opencompass | 7,699 | 中国 · 上海 | Apache-2.0 | 2026-12-16 | 开源大模型评测平台，覆盖中英文多数据集 |
+| 基准评测 | stanford-crfm/helm | 2,991 | 美国 · 斯坦福 | Apache-2.0 | 2026-06-05 | 多维度语言模型整体评测，关注可复现与透明口径 |
+| 安全红队 | NVIDIA/garak | 10,477 | 美国 · 圣克拉拉 | Apache-2.0 | 2026-12-16 | 扫描模型漏洞与越狱的对抗工具，对应红队用例 |
+| 提示词模板 | f/prompts.chat | 180,208 | 土耳其 · 伊斯坦布尔 | NOASSERTION | 2026-12-14 | 大型公开提示词库，代码 MIT、提示词内容 CC0 |
+| 提示词模板 | danielmiessler/Fabric | 44,959 | 美国 · 内华达 | MIT | 2026-12-17 | 一个任务一个 pattern 文件夹，命令行管道喂资料 |
+| 提示词模板 | stanfordnlp/dspy | 39,563 | 美国 · 斯坦福 | MIT | 2026-12-15 | 把提示词写成程序并自动优化，思路参考、非技术买家用不上 |
+| 结构化输出 | guidance-ai/guidance | 21,829 | 美国 · 西雅图 | MIT | 2026-05-21 | 带约束的生成与模板语言，适合需要严格格式的流程 |
+| 结构化输出 | dottxt-ai/outlines | 16,056 | 法国 · 巴黎 | Apache-2.0 | 2026-11-25 | 约束解码让开源模型只输出合法结构，本方向不跑本地模型暂不借 |
+| 观测平台 | langfuse/langfuse | 38,755 | 德国 · 柏林 | NOASSERTION | 2026-12-17 | 调用追踪、评估、提示词版本管理，可自托管 |
+| 观测平台 | comet-ml/opik | 23,650 | 美国 · 以色列 | Apache-2.0 | 2026-12-17 | 开源 LLM 评估与观测平台，带实验对比与追踪 |
+| 观测平台 | Arize-ai/phoenix | 12,698 | 美国 · 旧金山 | NOASSERTION | 2026-12-17 | OpenTelemetry 原生追踪 + 评估，适合线上监控 |
+| 评估断言 | promptfoo/promptfoo | 28,546 | 美国 · 旧金山 | MIT | 2026-12-17 | YAML 写提示词 × 用例 × 断言，命令行与 CI 批量跑；本页评估器借它的矩阵结构 |
+| 评估断言 | confident-ai/deepeval | 20,303 | 美国 · 旧金山 | Apache-2.0 | 2026-12-15 | 像 pytest 一样给模型输出写单元测试，断言失败带原因 |
+| 评估断言 | openai/evals | 19,938 | 美国 · 旧金山 | NOASSERTION | 2026-04-14 | 开源评估框架 + 公开评估注册表；「评估集也是资产」 |
+| 评估断言 | explodinggradients/ragas | 16,624 | 印度 · 班加罗尔 | Apache-2.0 | 2026-11-14 | RAG 专用指标：忠实度、上下文召回与精确率，可作为第二阶段指标参考 |
+| 评估断言 | UKGovernmentBEIS/inspect_ai | 3,560 | 英国 · 伦敦 | MIT | 2026-12-17 | 英国 AI 安全研究所的评估框架，可复现转录与沙箱执行 |
+| 评估断言 | braintrustdata/autoevals | 1,100 | 美国 · 旧金山 | MIT | 2026-12-13 | 规则、统计、模型当裁判三类打分器，先跑便宜规则再升级 |
+
+标准坐标：OWASP Top 10 for LLM Applications、NIST AI RMF、ISO/IEC 42001、EU AI Act。仅作坐标参考，不构成合规意见。
 
 ## 06 放大 100 倍：不改代码，先坏在哪里
 
@@ -212,12 +237,12 @@ promptfoo 的「提示词 × 用例 × 断言」矩阵。网页评估器、Pytho
 
 | 放大的是什么 | 实测或推断 | 先坏的地方 | 以后怎么改（只写方向） |
 |---|---|---|---|
-| 用例数 100 → 10000 | 实测：10000 条 × 5 条断言，评估约 37 ms，CSV 导出约 72 ms，文件约 4.2 MB | 评估本身不慢；先坏的是页面表格一次渲染上万行（推断） | 分页或只显示失败的行 |
-| 买家自写正则 | 实测：(a+)+$ 对 24 个 a 加 1 个 b 用了约 391 ms，每多 2 个字符约慢 3–4 倍 | 灾难性回溯会卡死页面，网页里没有超时保护 | 正则放进 Web Worker 并加超时，或限制写法 |
-| CSV 2 万行 | 实测：解析约 34 ms | 不是瓶颈 | — |
+| 用例数 100 → 10000 | 实测：10000 条 × 5 条断言，评估约 29 ms，CSV 导出约 63 ms，文件约 4.2 MB | 评估本身不慢；先坏的是页面表格一次渲染上万行（推断） | 分页或只显示失败的行 |
+| 买家自写正则 | 实测：(a+)+$ 对 24 个 a 加 1 个 b 用了约 327 ms，每多 2 个字符约慢 3–4 倍 | 灾难性回溯会卡死页面，网页里没有超时保护 | 正则放进 Web Worker 并加超时，或限制写法 |
+| CSV 2 万行 | 实测：解析约 33 ms | 不是瓶颈 | — |
 | 模板 3 → 300 | 推断 | toolbox.json 一个文件装不下，没有版本号，改坏了不知道 | 每个模板一个文件夹（借 Fabric），加版本号和更新日志 |
 | 买家 10 → 1000 | 推断 | 售后：模型一升级，几百人同时问「为什么不准了」 | 季度重跑断言，提前发更新说明；FAQ 先写「AI 结果需要人工判断」 |
-| 访问量 | GitHub 文档：Pages 有每月 100 GB 带宽的软限制 | 图片是主要流量，页面本身很小 | 图片已压缩到 1200 px 宽；再大就换 CDN |
+| 访问量 | GitHub 文档：Pages 有每月 100 GB 带宽的软限制 | 页面没有后端、没有外链图片，静态文件总量不大 | 先用着；真到上限再换 CDN 或拆分资源 |
 
 ## 07 20 项风险
 
@@ -294,10 +319,10 @@ promptfoo 的「提示词 × 用例 × 断言」矩阵。网页评估器、Pytho
 | t3 Top 3 | 2 个实测通过，1 个实测受限 | trials/t3_out.json |
 | t4 mustache.js + ajv | 6/6 | trials/t4_out.json |
 | t5 放大测试 | 见 06 节，只测不改 | trials/t5_out.json |
-| t6 页面工具（Playwright Chromium） | 21/21 | trials/t6_out.json |
-| axe 无障碍检查 | critical 0、serious 0（axe-core 4.14.1） | trials/t6_out.json |
-| 手机宽度 375 px 不溢出 | 页面宽 375 px / 视口 375 px | trials/t6_out.json |
+| t7 改版页面工具（Playwright Chromium） | 46/46 | trials/t7_out.json |
+| axe 无障碍检查 | critical 0、serious 0、moderate 0（axe-core 4.14.0） | trials/t7_out.json |
+| 手机宽度 375 px 不溢出 | 页面宽 375 px / 视口 375 px | trials/t7_out.json |
 | 线上 curl HEAD | 82/82 个已发布文件返回 200 | trials/head_check.json |
-| 线上页面复测（同一套 t6） | 21/21；axe critical / serious 合计 0 | trials/t6_live_out.json |
+| 线上页面复测（同一套 t7） | 待跑 | trials/t7_live_out.json |
 | 用你自己的模型跑 10 条用例 | 受限，等你来跑 | — |
 | 真实销售数据 | 没有。价格都是建议值 | — |
