@@ -1,0 +1,119 @@
+{
+ "summary": {
+  "checks": 21,
+  "passed": 21,
+  "axe": {
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0
+  },
+  "axeVersion": "4.14.1",
+  "overflow": {
+   "scrollWidth": 375,
+   "innerWidth": 375
+  },
+  "base": "https://wulinjun007.github.io/sidebiz-22-prompt-eval-toolbox/",
+  "browser": "chromium-1259",
+  "at": "2026-12-17T02:37:50.233Z"
+ },
+ "checks": [
+  {
+   "name": "页面 200",
+   "pass": true
+  },
+  {
+   "name": "模板 3 个",
+   "pass": true
+  },
+  {
+   "name": "竞品模板识别 3 个变量",
+   "pass": true
+  },
+  {
+   "name": "模板自查 4 项全过",
+   "pass": true
+  },
+  {
+   "name": "渲染 3 条、缺变量 0",
+   "pass": true
+  },
+  {
+   "name": "竞品示例：全部通过 1/3",
+   "pass": true,
+   "got": "全部通过 1/333%"
+  },
+  {
+   "name": "B 的原因里有「异常处理」和「据统计」",
+   "pass": true
+  },
+  {
+   "name": "导出 CSV 含 FAIL 行",
+   "pass": true,
+   "lines": 17
+  },
+  {
+   "name": "导出 Markdown",
+   "pass": true
+  },
+  {
+   "name": "导出 JSON 可解析",
+   "pass": true
+  },
+  {
+   "name": "负样本：缺变量被标出",
+   "pass": true,
+   "negative": true
+  },
+  {
+   "name": "简历示例：全部通过 1/3",
+   "pass": true
+  },
+  {
+   "name": "加断言后每条用例 5 项",
+   "pass": true
+  },
+  {
+   "name": "调用模型按钮是禁用的",
+   "pass": true
+  },
+  {
+   "name": "「AI 生成」标注 ≥ 3 处",
+   "pass": true
+  },
+  {
+   "name": "最后一节是 #verify",
+   "pass": true
+  },
+  {
+   "name": "9 个脚本下载链接都是 200",
+   "pass": true,
+   "links": 9,
+   "bad": 0
+  },
+  {
+   "name": "所有图片 200 且解码成功",
+   "pass": true,
+   "imgs": 26,
+   "dataUri": 3,
+   "notDecoded": 0
+  },
+  {
+   "name": "axe：critical 和 serious 为 0",
+   "pass": true,
+   "violations": []
+  },
+  {
+   "name": "没有页面错误",
+   "pass": true,
+   "errs": []
+  },
+  {
+   "name": "375 px 不横向溢出",
+   "pass": true,
+   "scrollWidth": 375,
+   "innerWidth": 375,
+   "wide": []
+  }
+ ]
+}

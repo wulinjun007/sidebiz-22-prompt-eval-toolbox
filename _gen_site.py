@@ -25,6 +25,7 @@ def sh(t):
 RAWJ = J("samples/raw-info.json"); RAWI = {x["info"]["full"]: x for x in RAWJ["repos"]}
 T1, T2, T3, T4, T5, T6 = (J("trials/t%d_out.json" % i) for i in range(1, 7))
 FR = J("trials/first_run_findings.json") or []
+HC, T6L = J("trials/head_check.json"), J("trials/t6_live_out.json")
 ROUNDS = J("iterations/rounds.json") or []
 TB = J("samples/toolbox.json")
 repos = []
@@ -212,6 +213,8 @@ ver_rows = [
  ["t6 页面工具（Playwright Chromium）", f'{s6.get("passed")}/{s6.get("checks")}', "trials/t6_out.json"],
  ["axe 无障碍检查", f'critical {ax.get("critical", "?")}、serious {ax.get("serious", "?")}（axe-core {s6.get("axeVersion", "?")}）', "trials/t6_out.json"],
  ["手机宽度 375 px 不溢出", f'页面宽 {ov.get("scrollWidth", "?")} px / 视口 {ov.get("innerWidth", "?")} px', "trials/t6_out.json"],
+ ["线上 curl HEAD", f'{HC.get("summary", {}).get("ok200")}/{HC.get("summary", {}).get("files")} 个已发布文件返回 200', "trials/head_check.json"],
+ ["线上页面复测（同一套 t6）", f'{T6L.get("summary", {}).get("passed")}/{T6L.get("summary", {}).get("checks")}；axe critical / serious 合计 {T6L.get("summary", {}).get("axe", {}).get("critical", 0) + T6L.get("summary", {}).get("axe", {}).get("serious", 0)}', "trials/t6_live_out.json"],
  ["用你自己的模型跑 10 条用例", "受限，等你来跑", "—"],
  ["真实销售数据", "没有。价格都是建议值", "—"],
 ]
